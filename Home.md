@@ -37,7 +37,7 @@ Ireland  has ISTAR (Intelligence & Recon).
 
 Latvia has the QRF.
 
-Finland has the airwing with the [NH 90](https://forums.bistudio.com/topic/178769-hafm-nh90-helicopter/) & [F-18 ](https://forums.bistudio.com/topic/154948-fa-18-super-hornet-and-su-35s-flanker-e/).
+Finland has the airwing with the [NH 90](https://forums.bistudio.com/topic/178769-hafm-nh90-helicopter/) & [F-18 ](https://forums.bistudio.com/topic/154948-fa-18-super-hornet-and-su-35s-flanker-e/). (I am using the Finnish F18's because there is no grippen as a seperate mod, and in my initial research it said they also where used)
 
 Norway, Lithuania & Estonia provides security on diferent levels.
 
