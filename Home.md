@@ -41,7 +41,7 @@ Finland has the airwing with the [NH 90](https://forums.bistudio.com/topic/17876
 
 Norway, Lithuania & Estonia provides security on diferent levels.
 
-The 3 big ones have the most units andassets, the security countries wil have less units and assets.
+The 3 big ones have the most units and assets, the security countries wil have less units and assets.
 Each country wil have their own marker and flag.
 I try to make custom weapons from [NATO SF and Russian Spetsnaz Weapons by massi](https://forums.bistudio.com/topic/151358-nato-sf-and-russian-spetsnaz-weapons-for-a3/?access_token=f10910b67d179d582320f57fa94325bb063437c01a60365e0b6923781c1d6adcbfe8285fcb076247bbf52386e7e118ea#036;b09e3db8372ff8b4e7370df78c7754f8&refresh_token=6ce28a677a23fefb6f2c0470e7f1332ddf2028f4c739b13c080d67a75243475703a22741ea14029b9a8a0a38d64159f3&#036;eaf417ac83992da018d228dbceb2d109) they may differ from the orriginal ones but are as close as it gets with out compromising to much on the mod.
 
