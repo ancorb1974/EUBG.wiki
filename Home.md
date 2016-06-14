@@ -41,7 +41,8 @@ Ireland  has ISTAR (Intelligence & Recon).
 
 Latvia has the QRF.
 
-Finland has the airwing with the [NH 90](https://forums.bistudio.com/topic/178769-hafm-nh90-helicopter/), Troop transport and Medevac. Its has also some ground units to provide security for the heli's.
+Finland has the airwing with the [NH 90](https://forums.bistudio.com/topic/178769-hafm-nh90-helicopter/), Troop transport and Medevac, and [F 18](https://forums.bistudio.com/topic/154948-fa-18-super-hornet-and-su-35s-flanker-e/) the reason I am using the F 18 is that there is no Saab Gripen mod and in my initial research it said they als ouse the F 18.
+Its has also some ground units to provide security for the heli's.
 
 Norway, Lithuania & Estonia provides security on different levels.
 
