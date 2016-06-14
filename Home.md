@@ -65,5 +65,7 @@ Finnish Defence Force: Normal units, Pilots and crew.
 
 Norwegian Army: Normal Units.
 
+Irish Defence Forces: Special Forces.
+
 
 ***
