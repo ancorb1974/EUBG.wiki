@@ -11,7 +11,7 @@ My set up for EUBG is making multiple battlegroups in their own PBO so they are 
 
 I am using mostly basic Bohemia models and vehicles, I do ask other modders if I can use their mods if it really have a big input to the EUBG mod.
 
-For weapons I am using the standard Bohemia weapons with the apex update there are allot of new usable weapons.
+For weapons I am using the standard Bohemia weapons with the apex update there are a lot of new usable weapons.
 I did change the names of them to be get that feeling.
 
 This is the reason I don't have any required mods, If this will change in the future, it can but I am trying to keep the requirements to a minimum.
